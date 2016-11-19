@@ -45,8 +45,9 @@ RecognitionResult.text // собственно, распознанный кус�
 
 ```
 var translator = new Translator(locale)
-translator.onResult = function(translateResult) { ... } // translateResult - объект типа TranslationResult
-translator.translate(recognitionResult); // recognitionResult - объект типа RecognitionResult
+translator.translate(recognitionResult, function(translateResult) { .. }); 
+// recognitionResult - объект типа RecognitionResult
+// translateResult - объект типа TranslationResult 
 ```
 
 ### Результат перевода (TranslationResult)
