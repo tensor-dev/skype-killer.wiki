@@ -16,8 +16,8 @@ API
 
 ```
 var detector = new LocaleDetector();
-detector.detect(?????) // TODO не понятно что на вход
-detector.onResult = function(locale) { ... } // locale - распознанный язык 
+detector.detect() 
+detector.onResult = function(locale) { ... } // locale (String) - распознанный язык 
 ```
 
 Распознавание
@@ -25,16 +25,33 @@ detector.onResult = function(locale) { ... } // locale - распознанны�
 
 ```
 var reco = new Recognizer(locale); // locale - язык распознавания
-reco.onResult = function(Result) { ... }
-reco.start(); // Начать распозначание
+reco.onResult = function(result) { ... } // result (объект типа RecognitionResult) - результат распознавания
+reco.start(); // Начать распознавание
 reco.stop(); // закончить распознавание
 ```
 
-### Объект результата распознавания
+### Объект результата распознавания (RecognitionResult)
 
 ```
-Result.locale // String, язык
-Result.id // порядковый номер результата, увеличивается с каждым новым результатом, пока живет Recognizer
-Result.text // собственно, распознанный кусок
+RecognitionResult.locale // String, язык
+RecognitionResult.id // порядковый номер результата, увеличивается с каждым новым результатом, пока живет Recognizer
+RecognitionResult.text // собственно, распознанный кусок
 ```
 
+Перевод
+-------
+
+Принимает текст на перевод, отдает результат учитывая очередность, полученную в поле `id`.
+
+```
+var translator = new Translator(locale)
+translator.onResult = function(translateResult) { ... } // translateResult - объект типа TranslationResult
+translator.translate(recognitionResult); // recognitionResult - объект типа RecognitionResult
+```
+
+### Результат перевода (TranslationResult)
+
+```
+TranslationResult.id
+TranslationResult.text
+```
