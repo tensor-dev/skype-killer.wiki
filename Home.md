@@ -16,8 +16,8 @@ API
 
 ```
 var detector = new LocaleDetector();
-detector.detect() 
 detector.onResult = function(locale) { ... } // locale (String) - распознанный язык 
+detector.detect() 
 ```
 
 Распознавание
