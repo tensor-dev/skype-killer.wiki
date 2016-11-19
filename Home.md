@@ -1,4 +1,3 @@
-
 Распознавание речи в браузере https://developer.mozilla.org/en-US/docs/Web/API/SpeechRecognition
 
 Перевод: https://tech.yandex.ru/translate/
@@ -69,3 +68,5 @@ define('YourModuleName', function() {
 
 });
 ```
+
+Презентация: https://docs.google.com/presentation/d/124eZuSQc9_dwqJBjzJYlwu5pvoAzYSumYTO1k6cNxvk/edit?usp=sharing
