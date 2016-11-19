@@ -11,6 +11,15 @@ Welcome to the skype-killer wiki!
 API
 ===
 
+Определение языка
+-----------------
+
+```
+var detector = new LocaleDetector();
+detector.detect(?????) // TODO не понятно что на вход
+detector.onResult = function(locale) { ... } // locale - распознанный язык 
+```
+
 Распознавание
 -------------
 
