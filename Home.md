@@ -2,7 +2,9 @@ Welcome to the skype-killer wiki!
 
 
 Распознавание речи в браузере https://developer.mozilla.org/en-US/docs/Web/API/SpeechRecognition
+
 Перевод: https://tech.yandex.ru/translate/
+
 Определение языка: https://tech.yandex.ru/speechkit/jsapi/
 
 
