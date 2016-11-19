@@ -4,25 +4,32 @@ class Recognizer {
     this.recognition.lang = locale;
     this.recognition.interimResults = false;
     this.recognition.maxAlternatives = 1;
+    this.isStarted = false;
   }
-  start(foo){
+  startrecog(foo){
     this.recognition.start();
-    console.log('Ready to receive a color command.');
-    this.recognition.onend = function() {
-      this.recognition.start();
-    }
+        this.recognition.onend = function() {
+           if(this.isStarted == false){
+              startrecog(foo);
+              this.stop();
+           }
+           else
+           {this.start();}
+        }
     this.recognition.onresult = function(event) {
       var text = event.results[0][0].transcript;
       foo(text);
     }
   }
-  stop(foo){
-    /*this.recognition.onspeechend = function() {
-      this.recognition.stop();
-    }*/
+  stoprecog(foo){
     this.recognition.onresult = function(event) {
       var text = event.results[0][0].transcript;
       foo(text);
     }
+    this.isStarted = true;
+      this.recognition.onend = function()
+      {
+          this.stop();
+      }
   }
 }
