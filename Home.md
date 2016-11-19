@@ -1,5 +1,3 @@
-Welcome to the skype-killer wiki!
-
 
 Распознавание речи в браузере https://developer.mozilla.org/en-US/docs/Web/API/SpeechRecognition
 
