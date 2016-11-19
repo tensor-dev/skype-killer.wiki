@@ -55,3 +55,18 @@ translator.translate(recognitionResult); // recognitionResult - объект т�
 TranslationResult.id
 TranslationResult.text
 ```
+
+Пример модуля
+=============
+
+```
+define('YourModuleName', function() {
+   
+   function MyModule() {}
+
+   MyModule.prototype.method = function() {}
+
+   return MyModule;
+
+});
+```
