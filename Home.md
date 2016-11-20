@@ -70,3 +70,5 @@ define('YourModuleName', function() {
 ```
 
 Презентация: https://docs.google.com/presentation/d/124eZuSQc9_dwqJBjzJYlwu5pvoAzYSumYTO1k6cNxvk/edit?usp=sharing
+
+https://docs.google.com/presentation/d/1dv0Tqedj8_kAUqZUG-VECt92ij0rsa_QDOiGyz7Ras0/edit?usp=sharing
